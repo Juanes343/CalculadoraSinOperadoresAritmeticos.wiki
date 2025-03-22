@@ -81,3 +81,4 @@ Los ASR (**Requerimientos Arquitectónicamente Significativos**) impactan direct
 - 📌 Se utilizan ramas (**branches**) para desarrollo y producción.
 - 📌 Se documentan los cambios en commits con mensajes descriptivos.
 - 📌 Se aplican **pull requests** para la integración de nuevas funcionalidades.
+
